@@ -77,7 +77,34 @@
 
 ---
 
-## 5. Всё сломалось и непонятно почему
+## 5. Git и GitHub
+
+| Симптом | Причина | Решение |
+|---|---|---|
+| `нечего коммитить, нет изменений в рабочем каталоге` | Нечего коммитить: всё сохранено и закоммичено | Это нормально; проверьте `git status` |
+| `fatal: No configured push destination` | Не подключён remote | `git remote add origin <url>`, проверить `git remote -v` |
+| `refusing to allow a Personal Access Token to create or update workflow '.github/workflows/...' without 'workflow' scope` | У токена нет права на workflow-файлы | Дать токену `Workflows: Read and write` (fine-grained) или scope `workflow` (classic); либо перейти на SSH-ключ — ему scope не нужен |
+| `remote: Support for password authentication was removed` | Ввели пароль аккаунта вместо токена | Personal access token или SSH |
+| `Permission denied (publickey)` | SSH-ключ не создан или не добавлен в GitHub | `ssh-keygen`, затем `cat ~/.ssh/id_ed25519.pub` → github.com/settings/keys; проверить `ssh -T git@github.com` |
+| `! [rejected] main -> main (fetch first)` | На remote уже есть коммиты (например, репозиторий создан с README) | `git pull --rebase origin main` → снова `git push` |
+| `remote: Repository not found` | Репозиторий не создан, опечатка в имени или токен без доступа к нему | Проверить URL (`git remote -v`), права токена |
+| Ушли только теги, ветки нет в GitHub | `git push --tags` без ветки | `git push -u origin main --tags` |
+| `error: remote origin already exists` | Remote уже есть | `git remote set-url origin <url>` |
+| `fatal: not a git repository` | Команда выполнена вне папки проекта | `cd` в папку проекта |
+
+Быстрый цикл для нового урока:
+
+~~~bash
+cd lesson-06-effects
+git add -A
+git commit -m "feat(lesson-06): эффекты и загрузка данных"
+git tag -a lesson-06 -m "Урок 6"
+git push --follow-tags
+~~~
+
+---
+
+## 6. Всё сломалось и непонятно почему
 
 Пошаговый «ребут» — выполняйте по порядку, пока не заработает:
 
