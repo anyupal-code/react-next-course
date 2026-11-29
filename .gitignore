@@ -1,0 +1,26 @@
+# зависимости
+node_modules
+
+# сборка
+dist
+dist-ssr
+.next
+.next-*
+
+# окружение
+.env
+.env.local
+*.local
+
+# редакторы и ОС
+.idea
+.vscode
+.DS_Store
+
+# логи и кэш
+*.log
+.npm
+.build-logs
+
+# учебный архив старого варианта уроков
+.legacy-cdn
