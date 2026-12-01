@@ -15,7 +15,7 @@
 | | 5. Формы и подъём состояния | [`lesson-05-forms`](lesson-05-forms) | ✅ готов |
 | | 6. Эффекты и загрузка данных (`useEffect`, `fetch`) | [`lesson-06-effects`](lesson-06-effects) | ✅ готов |
 | | 7. TypeScript в React | [`lesson-07-typescript`](lesson-07-typescript) | ✅ готов |
-| **3. Next.js** | 8. Зачем Next.js, `create-next-app`, структура проекта | `lesson-08-next-intro` | 🚧 план |
+| **3. Next.js** | 8. Зачем Next.js, `create-next-app`, структура проекта | [`lesson-08-next-intro`](lesson-08-next-intro) | ✅ готов |
 | | 9. App Router: файловый роутинг, `Link` | `lesson-09-app-router` | 🚧 план |
 | | 10. Серверные компоненты (RSC) | `lesson-10-server-components` | 🚧 план |
 | | 11. Загрузка данных и кэширование | `lesson-11-data-fetching` | 🚧 план |
@@ -56,6 +56,8 @@ npm run dev                # dev-сервер с горячей перезагр
 npm run build     # production-сборка в dist/
 npm run preview   # локальный просмотр сборки
 ```
+
+> **Уроки 1–7 — Vite** (порт 5173, сборка в `dist/`). **Уроки 8+ — Next.js**: `npm run dev` поднимает сервер на **порту 3000**, `npm run build` собирает в `.next/`, а посмотреть production-сборку можно через `npm run start` (а не `preview`).
 
 > ⚠️ **Не открывайте `index.html` двойным кликом и не используйте встроенный предпросмотр IDE:** страница запускается только через `npm run dev` (Vite), иначе JSX не компилируется и вы увидите пустой экран (в консоли — `404` на `src/main.jsx`).
 

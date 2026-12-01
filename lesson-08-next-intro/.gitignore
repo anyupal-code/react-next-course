@@ -1,0 +1,21 @@
+# зависимости
+node_modules
+
+# сборка Next.js
+.next
+out
+build
+
+# типы, генерируемые Next
+next-env.d.ts
+*.tsbuildinfo
+
+# окружение и локальные настройки
+.env
+.env.local
+.env.*.local
+
+# ОС и редакторы
+.DS_Store
+.idea
+.vscode
