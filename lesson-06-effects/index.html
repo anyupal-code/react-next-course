@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Урок 06. Эффекты и загрузка данных</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Подсказка, если страницу открыли без Vite: тогда /src/main.jsx не загружается -->
+    <script>
+      window.addEventListener('error', function (event) {
+        var el = event.target;
+        if (!el || el.tagName !== 'SCRIPT' || !el.src || el.src.indexOf('main.jsx') === -1) return;
+
+        document.body.innerHTML =
+          '<div style="max-width:620px;margin:60px auto;padding:24px 28px;font-family:Arial,sans-serif;line-height:1.6;color:#1c2733;background:#fff;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.1)">' +
+            '<h2 style="margin-top:0;color:#b3261e">Страница открыта без сборщика</h2>' +
+            '<p>Файл <code>src/main.jsx</code> не загрузился, поэтому React не запустился. Так бывает, если открыть <code>index.html</code> напрямую или через встроенный предпросмотр IDE: браузер не умеет компилировать JSX.</p>' +
+            '<p>Откройте терминал в папке урока и выполните:</p>' +
+            '<pre style="background:#f4f4f9;padding:12px 14px;border-radius:8px;overflow:auto">npm install\nnpm run dev</pre>' +
+            '<p>Затем откройте адрес из терминала — обычно <code>http://localhost:5173</code>.</p>' +
+          '</div>';
+      }, true);
+    </script>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

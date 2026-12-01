@@ -13,7 +13,7 @@
 | | 3. Состояние и интерактивность (`useState`) | [`lesson-03-react-state`](lesson-03-react-state) | ✅ готов |
 | | 4. Условный рендеринг, списки и `key` | [`lesson-04-conditional-lists`](lesson-04-conditional-lists) | ✅ готов |
 | | 5. Формы и подъём состояния | [`lesson-05-forms`](lesson-05-forms) | ✅ готов |
-| | 6. Эффекты и загрузка данных (`useEffect`, `fetch`) | `lesson-06-effects` | 🚧 план |
+| | 6. Эффекты и загрузка данных (`useEffect`, `fetch`) | [`lesson-06-effects`](lesson-06-effects) | ✅ готов |
 | | 7. TypeScript в React | `lesson-07-typescript` | 🚧 план |
 | **3. Next.js** | 8. Зачем Next.js, `create-next-app`, структура проекта | `lesson-08-next-intro` | 🚧 план |
 | | 9. App Router: файловый роутинг, `Link` | `lesson-09-app-router` | 🚧 план |
