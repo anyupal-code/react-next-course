@@ -16,7 +16,7 @@
 | | 6. Эффекты и загрузка данных (`useEffect`, `fetch`) | [`lesson-06-effects`](lesson-06-effects) | ✅ готов |
 | | 7. TypeScript в React | [`lesson-07-typescript`](lesson-07-typescript) | ✅ готов |
 | **3. Next.js** | 8. Зачем Next.js, `create-next-app`, структура проекта | [`lesson-08-next-intro`](lesson-08-next-intro) | ✅ готов |
-| | 9. App Router: файловый роутинг, `Link` | `lesson-09-app-router` | 🚧 план |
+| | 9. App Router: файловый роутинг, `Link` | [`lesson-09-app-router`](lesson-09-app-router) | ✅ готов |
 | | 10. Серверные компоненты (RSC) | `lesson-10-server-components` | 🚧 план |
 | | 11. Загрузка данных и кэширование | `lesson-11-data-fetching` | 🚧 план |
 | | 12. Server Actions и мутации | `lesson-12-server-actions` | 🚧 план |

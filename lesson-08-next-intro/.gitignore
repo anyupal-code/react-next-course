@@ -10,6 +10,9 @@ build
 next-env.d.ts
 *.tsbuildinfo
 
+# генерируется Next для AI-агентов
+AGENTS.md
+
 # окружение и локальные настройки
 .env
 .env.local
