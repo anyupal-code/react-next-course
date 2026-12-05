@@ -20,6 +20,9 @@ jobs:
           cache: npm
           cache-dependency-path: '**/package-lock.json'
 
+      - name: Проверить версии зависимостей
+        run: ./scripts/check-versions.sh
+
       - name: Собрать все уроки
         run: ./scripts/build-all.sh
 
