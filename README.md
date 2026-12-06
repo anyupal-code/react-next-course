@@ -19,7 +19,7 @@
 | | 9. App Router: файловый роутинг, `Link` | [`lesson-09-app-router`](lesson-09-app-router) | ✅ готов |
 | | 10. Серверные компоненты (RSC) | [`lesson-10-server-components`](lesson-10-server-components) | ✅ готов |
 | | 11. Загрузка данных и кэширование | [`lesson-11-data-fetching`](lesson-11-data-fetching) | ✅ готов |
-| | 12. Server Actions и мутации | `lesson-12-server-actions` | 🚧 план |
+| | 12. Server Actions и мутации | [`lesson-12-server-actions`](lesson-12-server-actions) | ✅ готов |
 | **4. Инструменты** | 13. Tailwind CSS | `lesson-13-tailwind` | 🚧 план |
 | | 14. ESLint, Prettier, git-флоу | `lesson-14-tooling` | 🚧 план |
 | **5. Проект** | 15. Итоговый проект (трекер задач) | `lesson-15-project` | 🚧 план |
